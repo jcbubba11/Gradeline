@@ -1,5 +1,5 @@
 {
- "run": "2026-11-29T20:29:08Z",
+ "run": "2026-11-30T08:17:18Z",
  "boards_ok": 2892,
  "boards_failed": 130,
  "usajobs": "ok",
@@ -8,7 +8,7 @@
   "adzuna": "skipped (ADZUNA_APP_ID / ADZUNA_APP_KEY not set)",
   "jooble": "skipped (JOOBLE_KEY not set)"
  },
- "postings": 22738,
+ "postings": 22485,
  "failures": [
   {
    "name": "Age of Learning",
