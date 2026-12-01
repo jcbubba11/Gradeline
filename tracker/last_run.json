@@ -1,14 +1,14 @@
 {
- "run": "2026-11-30T08:17:18Z",
- "boards_ok": 2892,
- "boards_failed": 130,
+ "run": "2026-12-01T01:59:03Z",
+ "boards_ok": 2891,
+ "boards_failed": 131,
  "usajobs": "ok",
  "aggregators": {
   "usajobs": "ok",
   "adzuna": "skipped (ADZUNA_APP_ID / ADZUNA_APP_KEY not set)",
   "jooble": "skipped (JOOBLE_KEY not set)"
  },
- "postings": 22485,
+ "postings": 22355,
  "failures": [
   {
    "name": "Age of Learning",
@@ -299,12 +299,6 @@
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
-   "name": "SHEIN",
-   "ats": "greenhouse",
-   "token": "shein",
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
    "name": "Shield AI",
    "ats": "ashby",
    "token": "f7d8749a-72d6-407c-bf98-292ea630c73a",
@@ -368,6 +362,12 @@
    "name": "Withum",
    "ats": "greenhouse",
    "token": "campusopportunities",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "name": "xAI",
+   "ats": "greenhouse",
+   "token": "xai",
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
@@ -623,6 +623,12 @@
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
+   "name": "FedEx Freight",
+   "ats": "workday",
+   "token": "freight|wd108|FXF_External_Career_Site",
+   "error": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  {
    "name": "Brink",
    "ats": "workday",
    "token": "brinks|wd5|brinkscareersus",
@@ -633,6 +639,12 @@
    "ats": "workday",
    "token": "walmart|wd5|WalmartExternal",
    "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+  },
+  {
+   "name": "Hargreaves Lansdown",
+   "ats": "workday",
+   "token": "hargreaveslansdown|wd3|hargreaveslansdown",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Busuu",
@@ -741,12 +753,6 @@
    "ats": "workday",
    "token": "osv-enterprise|wd1|EnterpriseBankTrust_Jobs",
    "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
-  },
-  {
-   "name": "MiTek",
-   "ats": "workday",
-   "token": "mii|wd5|MiTek",
-   "error": "HTTPError: HTTP Error 401: Unauthorized"
   },
   {
    "name": "Ncino",
