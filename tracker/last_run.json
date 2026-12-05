@@ -1,14 +1,14 @@
 {
- "run": "2026-12-05T07:42:41Z",
- "boards_ok": 1470,
- "boards_failed": 1552,
+ "run": "2026-12-05T20:27:32Z",
+ "boards_ok": 1469,
+ "boards_failed": 1553,
  "usajobs": "ok",
  "aggregators": {
   "usajobs": "ok",
   "adzuna": "skipped (ADZUNA_APP_ID / ADZUNA_APP_KEY not set)",
   "jooble": "skipped (JOOBLE_KEY not set)"
  },
- "postings": 22233,
+ "postings": 22225,
  "failures": [
   {
    "name": "Age of Learning",
@@ -422,7 +422,7 @@
    "name": "Allegro MicroSystems",
    "ats": "workday",
    "token": "allegromicro|wd5|allegrocareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "The Boeing Company",
@@ -434,7 +434,7 @@
    "name": "American Cancer Society Cancer Action Network",
    "ats": "workday",
    "token": "acs|wd5|acscan",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Amentum",
@@ -452,13 +452,13 @@
    "name": "GE Aerospace",
    "ats": "workday",
    "token": "geaerospace|wd5|ge_externalsite",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Eversource Energy",
    "ats": "workday",
    "token": "eversource|wd1|ExternalSite",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Teledyne",
@@ -515,10 +515,16 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Vertex Pharmaceuticals",
+   "ats": "workday",
+   "token": "vrtx|wd501|vertex_careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "Schweitzer Engineering Laboratories",
    "ats": "workday",
    "token": "selinc|wd1|SEL",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Tencent",
@@ -608,7 +614,7 @@
    "name": "Bank of Montreal",
    "ats": "workday",
    "token": "bmo|wd3|Privileged",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Proofpoint",
@@ -626,13 +632,13 @@
    "name": "National Renewable Energy Laboratory",
    "ats": "workday",
    "token": "nrel|wd5|nrel",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Circle",
    "ats": "workday",
    "token": "circle|wd1|Circle",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Spectrum Control",
@@ -650,7 +656,7 @@
    "name": "Techtronic Industries",
    "ats": "workday",
    "token": "tti|wd1|tti_pe",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "University of Maryland - College Park",
@@ -662,7 +668,7 @@
    "name": "Autodesk",
    "ats": "workday",
    "token": "autodesk|wd1|uni",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "ProPharma Group",
@@ -680,7 +686,7 @@
    "name": "CACI",
    "ats": "workday",
    "token": "caci|wd1|external",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Becton Dickinson",
@@ -698,7 +704,7 @@
    "name": "Otis",
    "ats": "workday",
    "token": "otis|wd5|REC_Ext_Gateway",
-   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Sony Pictures Entertainment",
@@ -722,7 +728,7 @@
    "name": "T-Mobile",
    "ats": "workday",
    "token": "tmobile|wd1|External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Harris Computer",
@@ -746,7 +752,7 @@
    "name": "Centific",
    "ats": "workday",
    "token": "centific|wd1|Centific_Global",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Ercot",
@@ -824,7 +830,7 @@
    "name": "Nelnet",
    "ats": "workday",
    "token": "nelnet|wd1|mynelnet",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Trainerize",
@@ -848,13 +854,13 @@
    "name": "University of Virginia",
    "ats": "workday",
    "token": "uva|wd1|uvastudentjobs",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "CCC Intelligent Solutions",
    "ats": "workday",
    "token": "cccis|wd1|broadbean_external",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Rockwell Automation",
@@ -896,13 +902,13 @@
    "name": "Aristocrat Leisure",
    "ats": "workday",
    "token": "aristocrat|wd3|aristocratexternalcareerssite",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Vanguard",
    "ats": "workday",
    "token": "vanguard|wd5|vanguard_external",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Fiserv",
@@ -986,7 +992,7 @@
    "name": "Medical University of South Carolina",
    "ats": "workday",
    "token": "musc|wd1|MUSC",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Fresenius Medical Care",
@@ -1046,7 +1052,13 @@
    "name": "Thales",
    "ats": "workday",
    "token": "thales|wd3|Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Nordson",
+   "ats": "workday",
+   "token": "nordsonhcm|wd501|nordsoncareers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "FanThreeSixty",
@@ -1148,7 +1160,7 @@
    "name": "Procter & Gamble (P&G)",
    "ats": "workday",
    "token": "pg|wd5|1000",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "KBR",
@@ -1160,13 +1172,13 @@
    "name": "ARRAY Technologies",
    "ats": "workday",
    "token": "arraytechinc|wd5|Array_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Carnegie Mellon University",
    "ats": "workday",
    "token": "cmu|wd5|cmu",
-   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "BorgWarner",
@@ -1214,7 +1226,7 @@
    "name": "Belk",
    "ats": "workday",
    "token": "belk|wd1|careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Royal Bank of Canada",
@@ -1238,7 +1250,7 @@
    "name": "PHINIA",
    "ats": "workday",
    "token": "phinia|wd5|PHINIA_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Canadian Tire",
@@ -1262,7 +1274,7 @@
    "name": "International Mission Board",
    "ats": "workday",
    "token": "golimitless|wd1|Staff_External_career_site",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Repsol",
@@ -1370,7 +1382,7 @@
    "name": "Equifax",
    "ats": "workday",
    "token": "equifax|wd5|UR_External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Sierra Nevada Corporation",
@@ -1466,7 +1478,7 @@
    "name": "Uline",
    "ats": "workday",
    "token": "uline|wd1|Uline_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Progyny",
@@ -1496,7 +1508,7 @@
    "name": "Genmab",
    "ats": "workday",
    "token": "genmab|wd3|Genmab_Careers_Site",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "DotDash Meredith",
@@ -1508,7 +1520,7 @@
    "name": "Marvell",
    "ats": "workday",
    "token": "marvell|wd1|MarvellCareers2",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Julius Baer",
@@ -1532,7 +1544,7 @@
    "name": "SOTI",
    "ats": "workday",
    "token": "soti|wd3|SOTI-Next-Gen",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "First Quality",
@@ -1556,7 +1568,7 @@
    "name": "S&T Bank",
    "ats": "workday",
    "token": "stbancorp|wd5|ST_Bank_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Hewlett Packard (HP)",
@@ -1568,13 +1580,13 @@
    "name": "Aptiv",
    "ats": "workday",
    "token": "aptiv|wd5|aptiv_careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Rochester Regional Health",
    "ats": "workday",
    "token": "rrhs|wd5|RRH",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Starz",
@@ -1730,7 +1742,7 @@
    "name": "Particle Measuring Systems",
    "ats": "workday",
    "token": "spectris|wd3|PMS_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Torch Technologies",
@@ -1808,7 +1820,7 @@
    "name": "University of Chicago",
    "ats": "workday",
    "token": "uchicago|wd5|External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "University of Texas at Austin",
@@ -1820,7 +1832,7 @@
    "name": "University System of New Hampshire",
    "ats": "workday",
    "token": "usnh|wd5|Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Baxter International",
@@ -1850,7 +1862,7 @@
    "name": "Centrica",
    "ats": "workday",
    "token": "centrica|wd3|Centrica",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Cadence Design Systems",
@@ -1868,7 +1880,7 @@
    "name": "Thomson Reuters",
    "ats": "workday",
    "token": "thomsonreuters|wd5|External_Career_Site",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Bread Financial",
@@ -1919,6 +1931,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Vertex Pharmaceuticals",
+   "ats": "workday",
+   "token": "vrtx|wd501|vertex_intern",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "City Of Olathe",
    "ats": "workday",
    "token": "olatheks|wd1|olatheks",
@@ -1958,7 +1976,7 @@
    "name": "Moog",
    "ats": "workday",
    "token": "moog|wd5|moog_external_career_site",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "The Campbell's Company",
@@ -2054,13 +2072,13 @@
    "name": "Northrop Grumman",
    "ats": "workday",
    "token": "ngc|wd1|Northrop_Grumman_External_Site",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Nasdaq",
    "ats": "workday",
    "token": "nasdaq|wd1|Global_External_Site",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Spellman High Voltage Electronics",
@@ -2150,7 +2168,7 @@
    "name": "Bloom Energy",
    "ats": "workday",
    "token": "bloomenergy|wd1|bloomenergycareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Auto Club Group",
@@ -2162,7 +2180,7 @@
    "name": "City of Austin",
    "ats": "workday",
    "token": "austintexas|wd5|COA_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Nissan",
@@ -2186,7 +2204,7 @@
    "name": "Booz Allen",
    "ats": "workday",
    "token": "bah|wd1|bah_jobs",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "TransPerfect",
@@ -2204,7 +2222,7 @@
    "name": "Flextronics International",
    "ats": "workday",
    "token": "flextronics|wd1|Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Thermo Fisher Scientific",
@@ -2228,7 +2246,7 @@
    "name": "Hendrick Motorsports",
    "ats": "workday",
    "token": "hendrick|wd5|HMSCareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Philips",
@@ -2282,6 +2300,12 @@
    "name": "FOX",
    "ats": "workday",
    "token": "fox|wd1|Domestic",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Live Nation Entertainment",
+   "ats": "workday",
+   "token": "livenation|wd503|LNExternalSite",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -2342,7 +2366,7 @@
    "name": "BECU",
    "ats": "workday",
    "token": "becu|wd1|External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Prairie View A&M University",
@@ -2510,7 +2534,7 @@
    "name": "Wounded Warrior Project",
    "ats": "workday",
    "token": "woundedwarriorproject|wd5|wwp",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "DataRobot",
@@ -2540,13 +2564,13 @@
    "name": "Red Bull Advanced Technologies",
    "ats": "workday",
    "token": "redbulltechnology|wd3|RB_Racing",
-   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Argonne National Laboratory",
    "ats": "workday",
    "token": "argonne|wd1|EDU_PUB",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "KLA",
@@ -2678,7 +2702,7 @@
    "name": "CliftonLarsonAllen",
    "ats": "workday",
    "token": "cliftonlarsonallen|wd1|CLA",
-   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Oklahoma State Government",
@@ -2732,7 +2756,7 @@
    "name": "JM Family",
    "ats": "workday",
    "token": "jmfamily|wd1|jmfamily_external",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Oregon State Government",
@@ -2942,7 +2966,7 @@
    "name": "Copeland",
    "ats": "workday",
    "token": "copeland|wd5|copeland_external_careers_page",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Cerence",
@@ -2954,6 +2978,12 @@
    "name": "YMCA of Metropolitan Atlanta",
    "ats": "workday",
    "token": "ymcaatlanta|wd1|ymca-careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Marmon Holdings",
+   "ats": "workday",
+   "token": "marmon|wd501|Marmon_Careers",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -3038,7 +3068,7 @@
    "name": "General Dynamics Information Technology",
    "ats": "workday",
    "token": "gdit|wd5|external_career_site",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "University Corporation for Atmospheric Research",
@@ -3110,7 +3140,7 @@
    "name": "Carrier Global",
    "ats": "workday",
    "token": "carrier|wd5|jobs",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "LabCorp",
@@ -3218,13 +3248,13 @@
    "name": "IGS Energy",
    "ats": "workday",
    "token": "igsenergy|wd1|IGS",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "UMB",
    "ats": "workday",
    "token": "umb|wd1|UMBExternal",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Equinix",
@@ -3362,7 +3392,7 @@
    "name": "Western Union",
    "ats": "workday",
    "token": "westernunion|wd5|WesternUnionJobs",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "CDW Corporation",
@@ -3374,13 +3404,13 @@
    "name": "Plexus",
    "ats": "workday",
    "token": "plexus|wd5|Plexus_Careers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   {
    "name": "Unisys",
    "ats": "workday",
    "token": "unisys|wd5|External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Saputo",
@@ -3398,13 +3428,13 @@
    "name": "Globus Medical",
    "ats": "workday",
    "token": "globusmedical|wd5|GMED_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Stoneridge",
    "ats": "workday",
    "token": "stoneridge|wd5|careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "St. Luke's University Health Network",
@@ -3422,7 +3452,7 @@
    "name": "AriensCo",
    "ats": "workday",
    "token": "arienscompany|wd5|external",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "CSA Group",
@@ -3518,7 +3548,7 @@
    "name": "Revantage Corporate Services",
    "ats": "workday",
    "token": "revantage|wd1|Revantage",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "HNTB",
@@ -3548,7 +3578,7 @@
    "name": "Fenwick & West",
    "ats": "workday",
    "token": "fenwick|wd1|Fenwick_External_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Vistra",
@@ -3578,13 +3608,13 @@
    "name": "VF",
    "ats": "workday",
    "token": "vfc|wd5|vfc_careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Sanofi",
    "ats": "workday",
    "token": "sanofi|wd3|SanofiCareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "TransUnion",
@@ -3602,7 +3632,7 @@
    "name": "SOTI",
    "ats": "workday",
    "token": "soti|wd3|Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "IDEX",
@@ -3626,7 +3656,7 @@
    "name": "NCR Voyix",
    "ats": "workday",
    "token": "ncr|wd1|ext_non_us",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "MSIG USA",
@@ -3644,7 +3674,7 @@
    "name": "Underwriters Laboratories",
    "ats": "workday",
    "token": "ulse|wd5|ulricareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Intelcom | Dragonfly",
@@ -3698,7 +3728,7 @@
    "name": "Envista",
    "ats": "workday",
    "token": "envista|wd1|envistacareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Snap Finance",
@@ -3716,6 +3746,12 @@
    "name": "Vanderlande Industries",
    "ats": "workday",
    "token": "vanderlande|wd3|careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Modernizing Medicine",
+   "ats": "workday",
+   "token": "modmed|wd501|ModMed12",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -3740,7 +3776,7 @@
    "name": "Ace Hardware",
    "ats": "workday",
    "token": "acehardware|wd1|External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Semtech",
@@ -3794,7 +3830,13 @@
    "name": "Volaris Group",
    "ats": "workday",
    "token": "volarisgroup|wd3|volaris",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Patterson Companies",
+   "ats": "workday",
+   "token": "pattersoncompanies|wd501|pdco",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Entrust",
@@ -3836,13 +3878,13 @@
    "name": "Howard University",
    "ats": "workday",
    "token": "howard|wd1|HU",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "American Fidelity",
    "ats": "workday",
    "token": "americanfidelity|wd5|External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Cenovus Energy",
@@ -3866,13 +3908,13 @@
    "name": "Invesco",
    "ats": "workday",
    "token": "invesco|wd1|IVZ",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Integrity",
    "ats": "workday",
    "token": "integritymarketing|wd1|Integrity",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "AutoNation",
@@ -3884,13 +3926,13 @@
    "name": "Jonas Software",
    "ats": "workday",
    "token": "talentmanagementsolution|wd3|JonasSoftwareUSA",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Deckers Brands",
    "ats": "workday",
    "token": "deckers|wd5|Deckers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Insmed",
@@ -3920,7 +3962,7 @@
    "name": "Brunswick",
    "ats": "workday",
    "token": "brunswick|wd1|search",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Clarivate",
@@ -3983,12 +4025,6 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "name": "Ancestry",
-   "ats": "workday",
-   "token": "ancestry|wd501|Careers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
    "name": "U.S. Bank",
    "ats": "workday",
    "token": "usbank|wd1|US_Bank_Careers",
@@ -4004,7 +4040,7 @@
    "name": "Cable One",
    "ats": "workday",
    "token": "cableone|wd1|Cable_One_External_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "doTERRA",
@@ -4022,6 +4058,12 @@
    "name": "Cisco",
    "ats": "workday",
    "token": "cisco|wd5|cisco_careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Symbotic",
+   "ats": "workday",
+   "token": "symbotic|wd504|Symbotic",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -4046,13 +4088,13 @@
    "name": "Jade Global",
    "ats": "workday",
    "token": "jadeglobal|wd5|jade_careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Zillow",
    "ats": "workday",
    "token": "zillow|wd5|Zillow_Group_External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Federal Home Loan Bank of Indianapolis",
@@ -4070,7 +4112,7 @@
    "name": "C&S Wholesale Grocers",
    "ats": "workday",
    "token": "cswg|wd1|cs_careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Ontario Health",
@@ -4124,7 +4166,7 @@
    "name": "Kraft Heinz",
    "ats": "workday",
    "token": "heinz|wd1|KraftHeinz_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Investment Management Corporation of Ontario",
@@ -4217,6 +4259,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "SEKO Logistics",
+   "ats": "workday",
+   "token": "sekologistics|wd503|Seko_Logistics",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "Robert Half",
    "ats": "workday",
    "token": "roberthalf|wd1|roberthalfcareers",
@@ -4256,7 +4304,7 @@
    "name": "Shaw Industries Group",
    "ats": "workday",
    "token": "shawinc|wd1|External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Agilent Technologies",
@@ -4280,7 +4328,7 @@
    "name": "Anglian Water",
    "ats": "workday",
    "token": "awg|wd3|AW",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Cystic Fibrosis Foundation",
@@ -4292,7 +4340,7 @@
    "name": "Imerys",
    "ats": "workday",
    "token": "imerys|wd3|imerys_career2",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Ken Garff Auto Group",
@@ -4346,13 +4394,13 @@
    "name": "Baker Tilly",
    "ats": "workday",
    "token": "bakertilly|wd5|BTCareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "CHEP",
    "ats": "workday",
    "token": "brambles|wd5|Brambles_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Ivy Tech Community College",
@@ -4364,7 +4412,7 @@
    "name": "Miami University",
    "ats": "workday",
    "token": "miamioh|wd5|miamioh-staff",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Financial Ombudsman Service",
@@ -4460,7 +4508,7 @@
    "name": "Ticketmaster",
    "ats": "workday",
    "token": "livenation|wd503|en",
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Arkansas Children's",
@@ -4556,7 +4604,7 @@
    "name": "Altasciences",
    "ats": "workday",
    "token": "altasciences|wd1|Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Maple Leaf Sports & Entertainment Partnership (MLSE)",
@@ -4592,19 +4640,19 @@
    "name": "KeyBank",
    "ats": "workday",
    "token": "keybank|wd5|External_Career_Site",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Blue Cross Blue Shield of Arizona",
    "ats": "workday",
    "token": "bcbsaz|wd1|bcbsazcareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "T.D. Williamson",
    "ats": "workday",
    "token": "tdwilliamson|wd1|TDWCareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Palo Alto Networks",
@@ -4652,7 +4700,7 @@
    "name": "Moss & Associates",
    "ats": "workday",
    "token": "mosscm|wd1|moss_careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Visa",
@@ -4706,13 +4754,13 @@
    "name": "LexisNexis Risk Solutions",
    "ats": "workday",
    "token": "relx|wd3|LexisNexisLegal",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Chevron Corporation",
    "ats": "workday",
    "token": "chevron|wd5|University",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "State Employees' Credit Union (SECU)",
@@ -4772,7 +4820,7 @@
    "name": "Prudential Financial",
    "ats": "workday",
    "token": "pru|wd5|Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "PGIM",
@@ -4838,7 +4886,7 @@
    "name": "Castleton Commodities International",
    "ats": "workday",
    "token": "osv-cci|wd1|CCICareers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   {
    "name": "Mosaic",
@@ -4916,7 +4964,7 @@
    "name": "Autostore",
    "ats": "workday",
    "token": "autostore|wd3|autostore",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Exclusive Networks",
@@ -4934,7 +4982,7 @@
    "name": "New York Post Holdings",
    "ats": "workday",
    "token": "dowjones|wd1|New_York_Post_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Nexstar",
@@ -4946,13 +4994,13 @@
    "name": "Marmon Holdings",
    "ats": "workday",
    "token": "marmon|wd501|Marmon_MSIP_Internships",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Northeastern University",
    "ats": "workday",
    "token": "northeastern|wd1|careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "American Electric Power",
@@ -4970,7 +5018,7 @@
    "name": "The Coca-Cola Company",
    "ats": "workday",
    "token": "coke|wd1|coca-cola-careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Pentair",
@@ -4982,7 +5030,7 @@
    "name": "Williams",
    "ats": "workday",
    "token": "williams|wd5|External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Netsmart",
@@ -5018,7 +5066,7 @@
    "name": "WGU",
    "ats": "workday",
    "token": "wgu|wd5|External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Ameren",
@@ -5036,7 +5084,7 @@
    "name": "Medline",
    "ats": "workday",
    "token": "medline|wd5|Medline",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "ING",
@@ -5078,7 +5126,7 @@
    "name": "Gartner",
    "ats": "workday",
    "token": "gartner|wd5|EXT",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "PIMCO",
@@ -5102,7 +5150,7 @@
    "name": "AltaGas",
    "ats": "workday",
    "token": "wgl|wd5|altagas",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Ryan Companies",
@@ -5126,7 +5174,7 @@
    "name": "Harris Central Appraisal District",
    "ats": "workday",
    "token": "hcad|wd5|HCADCareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Continental Resources",
@@ -5180,7 +5228,7 @@
    "name": "BRG",
    "ats": "workday",
    "token": "thinkbrg|wd5|BRG_External_Career_Site",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Frost",
@@ -5222,19 +5270,19 @@
    "name": "Polaris",
    "ats": "workday",
    "token": "polaris|wd5|PolarisJobs",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Canadian Solar",
    "ats": "workday",
    "token": "canadiansolar|wd5|CanadianSolar",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Multnomah County",
    "ats": "workday",
    "token": "multco|wd1|multco_jobs",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Wex",
@@ -5252,7 +5300,7 @@
    "name": "Customers Bank",
    "ats": "workday",
    "token": "customersbank|wd1|customersbankcareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Johnson Electric",
@@ -5270,6 +5318,12 @@
    "name": "Centene",
    "ats": "workday",
    "token": "centene|wd5|Centene_External",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Johns Manville",
+   "ats": "workday",
+   "token": "jm|wd103|External",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -5444,7 +5498,7 @@
    "name": "Michelin",
    "ats": "workday",
    "token": "michelinhr|wd3|Michelin",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Omnicom Group",
@@ -5468,12 +5522,6 @@
    "name": "HD Supply",
    "ats": "workday",
    "token": "hdsupply|wd1|External",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Allied Solutions",
-   "ats": "workday",
-   "token": "alliedsolutions|wd501|Allied_External",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -5510,7 +5558,13 @@
    "name": "Corteva",
    "ats": "workday",
    "token": "corteva|wd5|corteva",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Walmart",
+   "ats": "workday",
+   "token": "walmart|wd504|WalmartExternal",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "AstraZeneca",
@@ -5540,7 +5594,7 @@
    "name": "DIRECTV",
    "ats": "workday",
    "token": "directv|wd1|careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Simon Property Group",
@@ -5648,7 +5702,7 @@
    "name": "Kensho",
    "ats": "workday",
    "token": "spgi|wd5|Kensho_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "USAA",
@@ -5702,7 +5756,7 @@
    "name": "Delta Faucet",
    "ats": "workday",
    "token": "masco|wd1|deltafaucet",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Evolito",
@@ -5828,7 +5882,7 @@
    "name": "Brookfield",
    "ats": "workday",
    "token": "brookfield|wd5|brookfield",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Bass Pro Shops",
@@ -5927,12 +5981,6 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "name": "Risepoint",
-   "ats": "workday",
-   "token": "risepoint|wd503|Risepoint",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
    "name": "Athene",
    "ats": "workday",
    "token": "athene|wd5|athene_careers",
@@ -5942,12 +5990,6 @@
    "name": "Axiom Space",
    "ats": "workday",
    "token": "axiomspace|wd5|External_Career_Site",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Acima",
-   "ats": "workday",
-   "token": "upbound|wd501|Acima",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -5984,6 +6026,12 @@
    "name": "Vantor",
    "ats": "workday",
    "token": "maxar|wd1|Vantor",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Gorbel",
+   "ats": "workday",
+   "token": "gorbel|wd501|gorbelcareers",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -6062,13 +6110,13 @@
    "name": "JCDecaux",
    "ats": "workday",
    "token": "jcdecaux|wd3|ExternalSiteJCDUK",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Life Fitness",
    "ats": "workday",
    "token": "lifefitness|wd1|searchLFN",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Abbott",
@@ -6236,13 +6284,13 @@
    "name": "Prologis",
    "ats": "workday",
    "token": "prologis|wd5|Prologis_External_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Lake Michigan Credit Union",
    "ats": "workday",
    "token": "lmcu|wd5|lmcucareersite",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Ann & Robert H. Lurie Children\u2019s Hospital of Chicago",
@@ -6317,21 +6365,9 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "name": "Zebra Technologies",
-   "ats": "workday",
-   "token": "zebra|wd501|Zebra_careers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
    "name": "Sony",
    "ats": "workday",
    "token": "sonyglobal|wd1|Sony_Europe_Careers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Toyota",
-   "ats": "workday",
-   "token": "toyota|wd503|tmna",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -6356,7 +6392,7 @@
    "name": "Aegon Asset Management",
    "ats": "workday",
    "token": "transamerica|wd5|AUK_JobSite",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "National Indemnity Company",
@@ -6440,7 +6476,7 @@
    "name": "Brink",
    "ats": "workday",
    "token": "brinks|wd5|brinkscareersus",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "ERM",
@@ -6452,7 +6488,7 @@
    "name": "Walmart",
    "ats": "workday",
    "token": "walmart|wd5|WalmartExternal",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   {
    "name": "Dave & Busters",
@@ -6506,7 +6542,7 @@
    "name": "Columbia Sportswear Company",
    "ats": "workday",
    "token": "columbiasportswearcompany|wd5|CSC_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Columbia Sportswear Company",
@@ -6566,7 +6602,7 @@
    "name": "United Therapeutics Corporation",
    "ats": "workday",
    "token": "vhr-unither|wd5|External",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   {
    "name": "DaVita",
@@ -6602,7 +6638,7 @@
    "name": "Kohl's",
    "ats": "workday",
    "token": "kohls|wd1|kohlscareers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   {
    "name": "PVH",
@@ -6638,7 +6674,7 @@
    "name": "Pennsylvania State University",
    "ats": "workday",
    "token": "psu|wd1|PSU_Academic",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Belk",
@@ -6674,7 +6710,7 @@
    "name": "Texas A&M University - College Station",
    "ats": "workday",
    "token": "tamus|wd1|TAMU_External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "TaylorMade Golf",
@@ -6686,7 +6722,7 @@
    "name": "Texas A&M AgriLife Research",
    "ats": "workday",
    "token": "tamus|wd1|AgriLife_Research_External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "University of Pennsylvania",
@@ -6710,7 +6746,7 @@
    "name": "University of Mississippi Medical Center",
    "ats": "workday",
    "token": "ummc|wd5|UMCCareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "T-Mobile",
@@ -6728,7 +6764,7 @@
    "name": "Orchid Orthopedic Solutions",
    "ats": "workday",
    "token": "orchidortho|wd5|careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "The North Face",
@@ -6812,7 +6848,7 @@
    "name": "Pine Rest",
    "ats": "workday",
    "token": "pinerest|wd5|PineRest",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Blackberry",
@@ -6854,12 +6890,6 @@
    "name": "Arbella",
    "ats": "workday",
    "token": "arbella|wd5|Arbella",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Helen of Troy",
-   "ats": "workday",
-   "token": "helenoftroy|wd503|Main_HoT",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -6920,13 +6950,13 @@
    "name": "Ensora Health",
    "ats": "workday",
    "token": "therapybrands|wd1|EnsoraHealth",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Aramsco",
    "ats": "workday",
    "token": "aramsco|wd1|aramscocareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "2020 Companies",
@@ -7112,7 +7142,7 @@
    "name": "Simpro",
    "ats": "workday",
    "token": "simpro|wd3|simPRO_External_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "University of Kansas Medical Center",
@@ -7124,7 +7154,7 @@
    "name": "Indian River State College",
    "ats": "workday",
    "token": "irsc|wd5|external",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "RaceTrac",
@@ -7154,7 +7184,7 @@
    "name": "Cambridge Associates",
    "ats": "workday",
    "token": "cambridgeassociates|wd5|Handshake",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Brown Brothers Harriman",
@@ -7172,7 +7202,7 @@
    "name": "Everest",
    "ats": "workday",
    "token": "everestre|wd5|careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Bain Capital",
@@ -7202,7 +7232,7 @@
    "name": "ThoughtSpot",
    "ats": "workday",
    "token": "thoughtspot|wd5|careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Sanford Health",
@@ -7256,7 +7286,7 @@
    "name": "MECCA",
    "ats": "workday",
    "token": "mecca|wd3|careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Citi",
@@ -7292,13 +7322,13 @@
    "name": "Advance Auto Parts",
    "ats": "workday",
    "token": "advanceauto|wd5|advanceexternalcareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "ReliaQuest",
    "ats": "workday",
    "token": "reliaquest|wd5|ReliaQuest_Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "MassMutual Ascend",
@@ -7358,12 +7388,6 @@
    "name": "BlueCross BlueShield of South Carolina",
    "ats": "workday",
    "token": "ourhrconnect|wd501|SCBlues",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "MRI Software",
-   "ats": "workday",
-   "token": "mrisoftware|wd501|External_CareerSite",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -7490,7 +7514,7 @@
    "name": "Embry-Riddle Aeronautical University",
    "ats": "workday",
    "token": "embryriddle|wd1|External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Wolters Kluwer",
@@ -7583,12 +7607,6 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "name": "Depop",
-   "ats": "workday",
-   "token": "etsy|wd5|Depop_Careers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
    "name": "Denver Health",
    "ats": "workday",
    "token": "denverhealth|wd1|DHHA-Main",
@@ -7604,7 +7622,7 @@
    "name": "Brock University",
    "ats": "workday",
    "token": "brocku|wd3|brocku_careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Invenergy",
@@ -7664,13 +7682,13 @@
    "name": "Lineage Logistics",
    "ats": "workday",
    "token": "onelineage|wd1|external",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Adient",
    "ats": "workday",
    "token": "adient|wd3|External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Grand Canyon University",
@@ -7814,7 +7832,7 @@
    "name": "Morgan Lewis",
    "ats": "workday",
    "token": "morganlewis|wd5|morganlewis",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Franklin Templeton",
@@ -7838,7 +7856,7 @@
    "name": "Silicon Laboratories",
    "ats": "workday",
    "token": "silabs|wd1|SiliconlabsCareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Hinds Community College",
@@ -7862,7 +7880,7 @@
    "name": "SSM Health",
    "ats": "workday",
    "token": "ssmh|wd5|ssmhealth",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   {
    "name": "Chord Energy",
@@ -7880,7 +7898,7 @@
    "name": "Icon",
    "ats": "workday",
    "token": "icon|wd3|broadbean_external",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "OneOncology",
@@ -7904,7 +7922,7 @@
    "name": "Aviva Investors",
    "ats": "workday",
    "token": "aviva|wd1|Aviva_Investors_External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Aviva",
@@ -8162,7 +8180,7 @@
    "name": "Farmer Focus",
    "ats": "workday",
    "token": "farmerfocus|wd5|FarmerFocus",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "MiTek",
@@ -8210,7 +8228,7 @@
    "name": "Shell",
    "ats": "workday",
    "token": "shell|wd3|ShellCareers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "MedImpact",
@@ -8252,7 +8270,7 @@
    "name": "Acrisure",
    "ats": "workday",
    "token": "acrisure|wd1|Acrisure",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "CoStar Group",
@@ -8450,7 +8468,7 @@
    "name": "Wilmington Trust",
    "ats": "workday",
    "token": "mtb|wd5|wtexternal",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "FOX",
@@ -8468,7 +8486,7 @@
    "name": "Memorial Hermann",
    "ats": "workday",
    "token": "memorialhermann|wd5|external",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Pierre Fabre",
@@ -8630,7 +8648,7 @@
    "name": "Norton Rose Fulbright",
    "ats": "workday",
    "token": "nrf|wd3|External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Solventum",
@@ -8648,7 +8666,7 @@
    "name": "23andMe",
    "ats": "workday",
    "token": "23andme|wd5|23",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Ontic",
@@ -8666,12 +8684,6 @@
    "name": "Dyson",
    "ats": "workday",
    "token": "dyson|wd3|dyson_careers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Lyten",
-   "ats": "workday",
-   "token": "lyten|wd503|Lyten_External_Career_Site",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -8726,7 +8738,7 @@
    "name": "St. Jude Children's Research Hospital",
    "ats": "workday",
    "token": "stjude|wd1|stjude",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "CoxHealth",
@@ -8750,7 +8762,7 @@
    "name": "Dalcour Maclaren",
    "ats": "workday",
    "token": "dalcourmaclaren|wd3|Dalcour-Maclaren-Careers",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Spin Master Corp.",
@@ -8780,12 +8792,6 @@
    "name": "Gladstone Institutes",
    "ats": "workday",
    "token": "gladstone|wd503|careers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Hunt Electric",
-   "ats": "workday",
-   "token": "huntelec|wd501|HuntElectric_Careers",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -8906,7 +8912,7 @@
    "name": "Asurion",
    "ats": "workday",
    "token": "asurion|wd5|asurioncareers_us",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "LendingClub",
@@ -8948,6 +8954,12 @@
    "name": "Alfa Financial Software",
    "ats": "workday",
    "token": "alfa|wd3|alfa",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Medable",
+   "ats": "workday",
+   "token": "medable|wd503|explore-career-opportunities",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -9050,7 +9062,7 @@
    "name": "Sharp Packaging Services",
    "ats": "workday",
    "token": "sharpservices|wd3|Sharp",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "DuBois Chemicals",
@@ -9098,7 +9110,7 @@
    "name": "Pillsbury",
    "ats": "workday",
    "token": "pillsburylaw|wd5|External",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Montage International",
@@ -9140,12 +9152,6 @@
    "name": "Baptist Health",
    "ats": "workday",
    "token": "bhs|wd1|careers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Topgolf International",
-   "ats": "workday",
-   "token": "topgolf|wd501|TopgolfCareers",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -9212,7 +9218,7 @@
    "name": "Living Spaces",
    "ats": "workday",
    "token": "livingspaces|wd5|ls",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Morningstar",
@@ -9293,6 +9299,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Illuminate USA",
+   "ats": "workday",
+   "token": "illuminateusa|wd503|Illuminate_Careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "Morningstar",
    "ats": "workday",
    "token": "morningstar|wd5|MorningstarDBRS",
@@ -9315,12 +9327,6 @@
    "ats": "workday",
    "token": "fico|wd1|external",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Wells Fargo",
-   "ats": "workday",
-   "token": "wf|wd1|WellsFargoJobs|myworkdaysite",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   }
  ]
 }
