@@ -1,14 +1,14 @@
 {
- "run": "2026-12-22T00:32:47Z",
- "boards_ok": 1487,
- "boards_failed": 1535,
+ "run": "2026-12-22T13:57:40Z",
+ "boards_ok": 1467,
+ "boards_failed": 1555,
  "usajobs": "ok",
  "aggregators": {
   "usajobs": "ok",
   "adzuna": "skipped (ADZUNA_APP_ID / ADZUNA_APP_KEY not set)",
   "jooble": "skipped (JOOBLE_KEY not set)"
  },
- "postings": 21816,
+ "postings": 21744,
  "failures": [
   {
    "name": "60decibelsinc",
@@ -722,7 +722,7 @@
    "name": "University of Maryland - College Park",
    "ats": "workday",
    "token": "umd|wd1|UMCP",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   {
    "name": "Autodesk",
@@ -764,7 +764,13 @@
    "name": "Otis",
    "ats": "workday",
    "token": "otis|wd5|REC_Ext_Gateway",
-   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Applied Fluid Power",
+   "ats": "workday",
+   "token": "applied|wd501|applied",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Sony Pictures Entertainment",
@@ -905,6 +911,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "RXO",
+   "ats": "workday",
+   "token": "rxo|wd501|rxojobs",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "University of Virginia",
    "ats": "workday",
    "token": "uva|wd1|uvastudentjobs",
@@ -986,7 +998,7 @@
    "name": "Intel",
    "ats": "workday",
    "token": "intel|wd1|en-us",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "KION Group",
@@ -1175,6 +1187,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Graco",
+   "ats": "workday",
+   "token": "graco|wd501|Graco_Careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "Stanley Black & Decker",
    "ats": "workday",
    "token": "sbdinc|wd1|Stanley_Black_Decker_Career_Site",
@@ -1352,6 +1370,12 @@
    "name": "Lumentum",
    "ats": "workday",
    "token": "lumentum|wd5|LITE",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Premera Blue Cross",
+   "ats": "workday",
+   "token": "premera|wd5|premera",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -1955,12 +1979,6 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "name": "Vertex Pharmaceuticals",
-   "ats": "workday",
-   "token": "vrtx|wd501|vertex_intern",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
    "name": "City Of Olathe",
    "ats": "workday",
    "token": "olatheks|wd1|olatheks",
@@ -2060,12 +2078,6 @@
    "name": "Ribbon",
    "ats": "workday",
    "token": "vhr-genband|wd1|ribboncareers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Bose",
-   "ats": "workday",
-   "token": "boseallaboutme|wd503|Bose_Careers",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -2273,6 +2285,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Group 1001",
+   "ats": "workday",
+   "token": "group1001wd|wd5|careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "Hendrick Motorsports",
    "ats": "workday",
    "token": "hendrick|wd5|HMSCareers",
@@ -2330,6 +2348,12 @@
    "name": "FOX",
    "ats": "workday",
    "token": "fox|wd1|Domestic",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Live Nation Entertainment",
+   "ats": "workday",
+   "token": "livenation|wd503|LNExternalSite",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -2555,6 +2579,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Wounded Warrior Project",
+   "ats": "workday",
+   "token": "woundedwarriorproject|wd5|wwp",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "DataRobot",
    "ats": "workday",
    "token": "datarobot|wd1|DataRobot_External_Careers",
@@ -2582,7 +2612,7 @@
    "name": "Red Bull Advanced Technologies",
    "ats": "workday",
    "token": "redbulltechnology|wd3|RB_Racing",
-   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Argonne National Laboratory",
@@ -2786,7 +2816,7 @@
    "name": "Ryan",
    "ats": "workday",
    "token": "ryan|wd1|Students-Graduates",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "Fortrea",
@@ -2903,6 +2933,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Goosehead Insurance",
+   "ats": "workday",
+   "token": "goosehead|wd503|Careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "Rogers Behavioral Health",
    "ats": "workday",
    "token": "rogersbh|wd1|rbhcareer",
@@ -2996,12 +3032,6 @@
    "name": "YMCA of Metropolitan Atlanta",
    "ats": "workday",
    "token": "ymcaatlanta|wd1|ymca-careers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Marmon Holdings",
-   "ats": "workday",
-   "token": "marmon|wd501|Marmon_Careers",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -3845,6 +3875,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Patterson Companies",
+   "ats": "workday",
+   "token": "pattersoncompanies|wd501|pdco",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "Entrust",
    "ats": "workday",
    "token": "entrust|wd1|entrustcareers",
@@ -4067,6 +4103,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Symbotic",
+   "ats": "workday",
+   "token": "symbotic|wd504|Symbotic",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "Saks Global",
    "ats": "workday",
    "token": "saks|wd1|careers_at_saks",
@@ -4076,7 +4118,7 @@
    "name": "LiveRamp",
    "ats": "workday",
    "token": "liveramp|wd5|LiveRampCareers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Ultra Intelligence and Communications",
@@ -4346,7 +4388,7 @@
    "name": "Magnite",
    "ats": "workday",
    "token": "osv-rubicon|wd5|MagniteCareers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   {
    "name": "RSM",
@@ -4382,7 +4424,7 @@
    "name": "Chegg",
    "ats": "workday",
    "token": "osv-chegg|wd5|Chegg",
-   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Baker Tilly",
@@ -4502,7 +4544,7 @@
    "name": "Ticketmaster",
    "ats": "workday",
    "token": "livenation|wd503|en",
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Arkansas Children's",
@@ -4598,6 +4640,12 @@
    "name": "Altasciences",
    "ats": "workday",
    "token": "altasciences|wd1|Careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Maple Leaf Sports & Entertainment Partnership (MLSE)",
+   "ats": "workday",
+   "token": "mlse|wd3|MLSE",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -4724,12 +4772,6 @@
    "name": "TelevisaUnivision",
    "ats": "workday",
    "token": "univision|wd1|External",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Datasite",
-   "ats": "workday",
-   "token": "datasite|wd1|datasite",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -4874,7 +4916,7 @@
    "name": "Castleton Commodities International",
    "ats": "workday",
    "token": "osv-cci|wd1|CCICareers",
-   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Mosaic",
@@ -5093,6 +5135,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Texas Permanent School Fund Corporation",
+   "ats": "workday",
+   "token": "texaspsf|wd501|TexasPSFCareers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "IKO",
    "ats": "workday",
    "token": "iko|wd3|iko_careers",
@@ -5150,6 +5198,12 @@
    "name": "Dimensional Fund Advisors",
    "ats": "workday",
    "token": "dimensional|wd5|dfa_careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Harris Central Appraisal District",
+   "ats": "workday",
+   "token": "hcad|wd5|HCADCareers",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -5654,6 +5708,12 @@
    "name": "Bird Construction",
    "ats": "workday",
    "token": "bird|wd3|BirdConstructionCareers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Polar Semiconductor",
+   "ats": "workday",
+   "token": "polarsemi|wd501|Polar",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -6359,9 +6419,21 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Aegon Asset Management",
+   "ats": "workday",
+   "token": "transamerica|wd5|AUK_JobSite",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "National Indemnity Company",
    "ats": "workday",
    "token": "nationalindemnity|wd5|NICO",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "CSAA Insurance Group",
+   "ats": "workday",
+   "token": "aaaie|wd1|CSAACareers2",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -6413,6 +6485,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Lloyds Bank",
+   "ats": "workday",
+   "token": "lbg|wd3|LBG_Careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "Apache Industrial",
    "ats": "workday",
    "token": "apacheip|wd1|apache_careers",
@@ -6428,7 +6506,7 @@
    "name": "Brink",
    "ats": "workday",
    "token": "brinks|wd5|brinkscareersus",
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "ERM",
@@ -6440,7 +6518,7 @@
    "name": "Walmart",
    "ats": "workday",
    "token": "walmart|wd5|WalmartExternal",
-   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Dave & Busters",
@@ -6518,7 +6596,7 @@
    "name": "Busuu",
    "ats": "workday",
    "token": "osv-chegg|wd5|Busuu",
-   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "QVC Group",
@@ -6548,7 +6626,7 @@
    "name": "United Therapeutics Corporation",
    "ats": "workday",
    "token": "vhr-unither|wd5|External",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   {
    "name": "DaVita",
@@ -6596,7 +6674,7 @@
    "name": "OneDigital",
    "ats": "workday",
    "token": "onedigital|wd5|onedigital",
-   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Allison Transmission",
@@ -6797,6 +6875,24 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Blackberry",
+   "ats": "workday",
+   "token": "bb|wd3|QNX",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Collectors",
+   "ats": "workday",
+   "token": "collectorsuniverse|wd1|collectors",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Unilever",
+   "ats": "workday",
+   "token": "unilever|wd3|Unilever_Experienced_Professionals",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "J.Crew",
    "ats": "workday",
    "token": "jcrew|wd1|FriendsFamilyCareers",
@@ -6806,6 +6902,12 @@
    "name": "Chaucer Group",
    "ats": "workday",
    "token": "chaucergroup|wd3|chaucer_group_careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Qualifacts",
+   "ats": "workday",
+   "token": "qualifacts|wd5|Qualifacts_External_Careers",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -6998,7 +7100,7 @@
    "name": "Fragomen",
    "ats": "workday",
    "token": "fragomen|wd1|FragomenCareers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   {
    "name": "QuidelOrtho",
@@ -7307,9 +7409,9 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "name": "MRI Software",
+   "name": "BlueCross BlueShield of South Carolina",
    "ats": "workday",
-   "token": "mrisoftware|wd501|External_CareerSite",
+   "token": "ourhrconnect|wd501|SCBlues",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -7808,7 +7910,7 @@
    "name": "SSM Health",
    "ats": "workday",
    "token": "ssmh|wd5|ssmhealth",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   {
    "name": "Chord Energy",
@@ -7913,6 +8015,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Sarah Cannon Research Institute (SCRI)",
+   "ats": "workday",
+   "token": "mckesson|wd3|SCRI_Careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "AllianceBernstein",
    "ats": "workday",
    "token": "abglobal|wd1|alliancebernsteincareers",
@@ -7970,7 +8078,7 @@
    "name": "Enterprise Bank & Trust",
    "ats": "workday",
    "token": "osv-enterprise|wd1|EnterpriseBankTrust_Jobs",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   {
    "name": "Sentry Insurance",
@@ -8081,12 +8189,6 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "name": "Chickasaw Nation Industries",
-   "ats": "workday",
-   "token": "cni|wd503|CNI",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
    "name": "Halma",
    "ats": "workday",
    "token": "halma|wd3|Halma",
@@ -8126,12 +8228,6 @@
    "name": "World Kinect",
    "ats": "workday",
    "token": "wfscorp|wd5|wfscareers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Bonterra",
-   "ats": "workday",
-   "token": "bonterra|wd1|bonterratech",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -8510,7 +8606,7 @@
    "name": "Ncino",
    "ats": "workday",
    "token": "ncino|wd5|nCinoCareers",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Synechron",
@@ -8519,9 +8615,21 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Formula 1",
+   "ats": "workday",
+   "token": "formulaone|wd3|F1",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "Agilent Technologies",
    "ats": "workday",
    "token": "agilent|wd5|Agilent_Careers",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "COUNTRY Financial",
+   "ats": "workday",
+   "token": "countryfinancial|wd5|COUNTRYCorporateExternal",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -8879,6 +8987,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "Medable",
+   "ats": "workday",
+   "token": "medable|wd503|explore-career-opportunities",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "Echo Global Logistics",
    "ats": "workday",
    "token": "echo|wd1|Echo_Logistics",
@@ -8894,12 +9008,6 @@
    "name": "Restaurant Technologies",
    "ats": "workday",
    "token": "restauranttechnologies|wd5|RT",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Daikin Applied",
-   "ats": "workday",
-   "token": "daikinapplied|wd1|Pre-Selected_Candidate_Site",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
@@ -8931,6 +9039,12 @@
    "ats": "workday",
    "token": "cspire-telapex|wd12|external-careers",
    "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
+  },
+  {
+   "name": "UFP Industries",
+   "ats": "workday",
+   "token": "ufpi|wd503|ufpi",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Millennium Physician Group",
@@ -9059,12 +9173,6 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
-   "name": "Topgolf International",
-   "ats": "workday",
-   "token": "topgolf|wd501|TopgolfCareers",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
    "name": "ZRS Management",
    "ats": "workday",
    "token": "zrsmanagement|wd5|zrs_careers",
@@ -9107,6 +9215,12 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
+   "name": "AT&T",
+   "ats": "workday",
+   "token": "att|wd1|attcollege",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
    "name": "Essex",
    "ats": "workday",
    "token": "essex|wd5|essexcareers",
@@ -9128,6 +9242,12 @@
    "name": "Morningstar",
    "ats": "workday",
    "token": "morningstar|wd5|Morningstar",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Centric Software",
+   "ats": "workday",
+   "token": "centricsoftware|wd501|Centric",
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
